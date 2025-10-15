@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+/*.pyc
+/*.pyo
+/*.pyd
+/*.env
+/*.venv
+
+# Data / outputs
+json-files/
+raw-files/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
